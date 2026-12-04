@@ -52,6 +52,8 @@ export default function getBlocklist(/**@type {Document}*/document) /** @type {F
       '#jpx-wp-front-container',
       '[data-testid="primis-player-inline"]',
       '[class^="PrimisPlayer_player-poster-wrapper"]',
+      // Facebook ads (but done in a general way so may catch other ads). Hopefully not too aggressive.
+      'a[attributionsrc="_blank"][href*="utm_medium=paid"]'
     ],
     /** @type {{selector: string?, func: (elem: Element) => any}[]} */
     func: [
